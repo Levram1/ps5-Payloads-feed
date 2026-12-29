@@ -1,0 +1,31 @@
+{
+  "name": "PS5 Payloads - Pharaoh2k & eymenhuda",
+  "payloads": [
+    {
+      "id": "kstuff-ng-p2k",
+      "name": "Kstuff-ng-p2k",
+      "filename": "kstuff-ng-p2k-1.06.3.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.3/kstuff-ng-p2k-1.06.3.elf",
+      "description": "Última publicación estable del repositorio de Pharaoh2k. Consulta las notas de versión para conocer sus firmwares compatibles.",
+      "version": "v1.06.3",
+      "last_update": "2026-12-29",
+      "category": "System",
+      "author": "Pharaoh2k",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
+      "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d"
+    },
+    {
+      "id": "elnino-autoloader",
+      "name": "ElNino Autoloader (eymenhuda)",
+      "filename": "eymenhuda-elninoautoloader.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
+      "description": "Instalador del autoloader ElNino para PS5. Consulta las notas de versión para confirmar los firmwares compatibles.",
+      "version": "v1.0.7",
+      "last_update": "2026-12-27",
+      "category": "System",
+      "author": "eymenhuda",
+      "source": "https://github.com/eymenhuda/elnino-autoloader",
+      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81"
+    }
+  ]
+}
