@@ -104,15 +104,15 @@
       "id": "elkerninostuff",
       "icon_key": "4dad1dad516aea0a3b8865f40f53c65401e739db6298a0380104b61bd73ea5d8",
       "name": "ElKerninoStuff (14.xx)",
-      "filename": "ElKerninoStuff-v0.1.7.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf",
-      "description": "14.00–14.42 declarado en v0.1.7. Desarrollo experimental; se han comunicado problemas de reposo y estabilidad. No combinar con otros Kstuff.",
-      "version": "v0.1.7",
-      "last_update": "2026-12-28",
+      "filename": "ElKerninoStuff-v0.1.8.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
+      "description": "Release nueva o distinta sin revisión de firmware. Referencia anterior (v0.1.7): 14.00–14.42 declarado en v0.1.7. Desarrollo experimental; se han comunicado problemas de reposo y estabilidad. No combinar con otros Kstuff.",
+      "version": "v0.1.8",
+      "last_update": "2026-12-29",
       "category": "System",
       "author": "Fenix46",
       "source": "https://github.com/Fenix46/kstuff-ng-14.xx",
-      "checksum": "f5d7b79fa77aea4f26bdd1396c2c3013f3316b9737ade499bba3ec4a121429da"
+      "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee"
     },
     {
       "id": "kraken-mount",
