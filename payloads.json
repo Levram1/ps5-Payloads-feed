@@ -48,15 +48,15 @@
       "id": "zftpd",
       "icon_key": "ba87404a101e82210c6db18d51e30dcd1e66f18b919cf62db567100ca04cdbc5",
       "name": "zftpd (FTP + Web)",
-      "filename": "zftpd-ps5-zhttp-v1.8.1.elf",
-      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.8.1/zftpd-ps5-zhttp-v1.8.1.elf",
-      "description": "Servidor FTP y gestor de archivos web. El autor declara soporte PS5 hasta 14.42. Solo en redes de confianza.",
-      "version": "v1.8.1",
-      "last_update": "2026-12-26",
+      "filename": "zftpd-ps5-zhttp-v1.9.0.elf",
+      "url": "https://github.com/seregonwar/zftpd/releases/download/v1.9.0/zftpd-ps5-zhttp-v1.9.0.elf",
+      "description": "Release nueva o distinta sin revisión de firmware. Referencia anterior (v1.8.1): Servidor FTP y gestor de archivos web. El autor declara soporte PS5 hasta 14.42. Solo en redes de confianza.",
+      "version": "v1.9.0",
+      "last_update": "2026-12-30",
       "category": "Networking & Servers",
       "author": "seregonwar",
       "source": "https://github.com/seregonwar/zftpd",
-      "checksum": "8e3dcf4aa3b18325d5f6ced2eaa2ae90f3d076406d56f201c31479648338a269"
+      "checksum": "cbe0ad8fcfa1d3a1c62d73e27e63e35edb7fbf54a13ee38b37870f96f3ebf5b7"
     },
     {
       "id": "nanodns",
@@ -104,15 +104,15 @@
       "id": "elkerninostuff",
       "icon_key": "4dad1dad516aea0a3b8865f40f53c65401e739db6298a0380104b61bd73ea5d8",
       "name": "ElKerninoStuff (14.xx)",
-      "filename": "ElKerninoStuff-v0.1.8.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.8/kstuff.elf",
+      "filename": "ElKerninoStuff-v0.1.9.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
       "description": "Release nueva o distinta sin revisión de firmware. Referencia anterior (v0.1.7): 14.00–14.42 declarado en v0.1.7. Desarrollo experimental; se han comunicado problemas de reposo y estabilidad. No combinar con otros Kstuff.",
-      "version": "v0.1.8",
-      "last_update": "2026-12-29",
+      "version": "v0.1.9",
+      "last_update": "2026-12-30",
       "category": "System",
       "author": "Fenix46",
       "source": "https://github.com/Fenix46/kstuff-ng-14.xx",
-      "checksum": "01d2ae7ef4a1b4249bb17ac0ae6a6339cd2733dcc59860184d3a61b0f771a0ee"
+      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b"
     },
     {
       "id": "kraken-mount",
@@ -155,6 +155,34 @@
       "author": "itsPLK",
       "source": "https://github.com/itsPLK/ps5-pkg-manager",
       "checksum": "ca0917b574e5ddf9bfc9569e4bbda982486bcb143dd3a0574daa859b555e67d4"
+    },
+    {
+      "id": "gtavi-unlockfps",
+      "icon_key": "f26fed307d1d028118a2724a9438c6ba075122a56a663f5275eb6e795c6e7e63",
+      "name": "ViceTuner (GTA VI FPS Unlocker)",
+      "filename": "ViceTuner_v2.4.4.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.4/ViceTuner_v2.4.4.elf",
+      "description": "v2.4.4 declara soporte hasta firmware 14.42 para PS5 y PS5 Pro. Límite seleccionable de 30/40/60 FPS y ajustes gráficos. 60 FPS reales no garantizados; la generación de fotogramas solo está disponible en entornos compatibles con Full Mode, no en copias retail PSN/disco en XOM Data-Only Mode. Experimental. No duplicar ajustes de FPS con otros parches. Solo juego local y autorizado.",
+      "version": "v2.4.4",
+      "last_update": "2026-12-26",
+      "category": "Game Patches",
+      "author": "HSgod",
+      "source": "https://github.com/HSgod/ViceTuner",
+      "checksum": "ec3637ce619dadb31b15e117c5bb8e8ac5e974dfebf4fa6d5f79ea151549447c"
+    },
+    {
+      "id": "ps5-fgng",
+      "icon_key": "3f88e052006c8d574a67156636d05eec85995e9abe89c9b12dbe1dcea2374ead",
+      "name": "PS5-FGNG (GTA VI Frame Generation)",
+      "filename": "ps5-fg-ng-1.0.0.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
+      "description": "v1.0.0: variante MOTION/FSR3 recomendada por el autor, para GTA VI 01.002.001. El ELF publicado reconoce 14.00/14.10 según PR #310; no se confirma funcionamiento en todos los modelos. El soporte de 14.23/14.40 tiene propuestas de cambios al SDK, no una release oficial. 30→60 FPS generados, no 60 FPS nativos. No combinar con ViceTuner u otros generadores de fotogramas.",
+      "version": "v1.0.0",
+      "last_update": "2026-12-19",
+      "category": "Game Patches",
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/ps5-fgng",
+      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156"
     },
     {
       "id": "ps5upload",
@@ -407,6 +435,20 @@
       "author": "drakmor",
       "source": "https://github.com/drakmor/ftpsrv",
       "checksum": "284783dbf014235c44904ed83a2900398576191ce49dc2ccdc258d802a35a673"
+    },
+    {
+      "id": "anypad-ps5",
+      "icon_key": "17a982dab8706b1fcc0461dba64f77ae18835aa3b0c8486fcc264157e24d7ba8",
+      "name": "AnyPad PS5 (v3 experimental)",
+      "filename": "AnyPad-PS5-v3.elf",
+      "url": "https://github.com/brunocdasilva79-dev/AnyPad-PS5/releases/download/v3/AnyPad-PS5-v3.elf",
+      "description": "Controles de PS4, Xbox, Nintendo y otros mandos compatibles. v3 se ha probado por su autor solo en PS5 Slim 13.60; declara soporte experimental para otros firmwares, sin confirmar 14.xx. Incluido por petición; versión de prueba. No se recomienda asumir compatibilidad en 14.xx.",
+      "version": "v3",
+      "last_update": "2026-12-28",
+      "category": "Utilities & Tools",
+      "author": "brunocdasilva79-dev",
+      "source": "https://github.com/brunocdasilva79-dev/AnyPad-PS5",
+      "checksum": "b93d80c1157bfbcb72bac5e775b6e9ca13eaba76c5fff1d08e1564d1fc776d17"
     }
   ]
 }
