@@ -159,16 +159,16 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload",
-      "filename": "ps5upload_v14.0.15.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.15.elf",
+      "filename": "ps5upload_v14.0.18.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.18.elf",
       "source": "https://github.com/phantomptr/ps5upload",
-      "description": "14.xx: transferencias observadas en 14.42 con helper 14.0.2; las releases 14.0.14/15 tienen limitaciones y funciones sin verificar. Requiere cliente de la misma versión.",
-      "version": "v14.0.15",
-      "last_update": "2026-12-29",
+      "description": "Versión nueva o distinta sin revisión de firmware. Referencia anterior (v14.0.14, v14.0.15): 14.xx: transferencias observadas en 14.42 con helper 14.0.2; las releases 14.0.14/15 tienen limitaciones y funciones sin verificar. Requiere cliente de la misma versión.",
+      "version": "v14.0.18",
+      "last_update": "2026-12-30",
       "category": "Networking & Servers",
       "author": "phantomptr",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
-      "checksum": "2a550b9f2e798525a274ae69b7d5d6712d7688ff3fa2bcf2d84b14b83502ad0f"
+      "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866"
     },
     {
       "id": "ps5-app-dumper",
@@ -215,16 +215,16 @@
     {
       "id": "neoenabler",
       "name": "NeoEnabler",
-      "filename": "NeoEnabler_v0.8.1.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.8.1.elf",
+      "filename": "NeoEnabler_v0.9.0.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.0.elf",
       "source": "https://github.com/gasb07/NeoEnabler",
-      "description": "v0.8.1 añade soporte 14.42. Requiere PS Patch System compatible; el autor enlaza el fork 14.42v2, no el ELF original del mirror. Funciones sujetas a firmware y juego.",
-      "version": "v0.8.1",
-      "last_update": "2026-12-27",
+      "description": "Versión nueva o distinta sin revisión de firmware. Referencia anterior (v0.8.1): v0.8.1 añade soporte 14.42. Requiere PS Patch System compatible; el autor enlaza el fork 14.42v2, no el ELF original del mirror. Funciones sujetas a firmware y juego.",
+      "version": "v0.9.0",
+      "last_update": "2026-12-29",
       "category": "Games",
       "author": "gasb07",
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d",
-      "checksum": "51d4f76f591fc20866bb400f94518cf1cb09ef2f4f95fb69c96ad864c021be3d"
+      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63"
     },
     {
       "id": "welcomehubactivator",
