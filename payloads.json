@@ -21,14 +21,14 @@
       "icon_key": "a56ca1cb5a174e7e132cca056bbfc54d15f754bd6a912b6d1a9c2595b4cf94c8",
       "name": "ElNino Autoloader (eymenhuda)",
       "filename": "eymenhuda-elninoautoloader.elf",
-      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.7/eymenhuda-elninoautoloader.elf",
-      "description": "Firmware 14.00–14.42 declarado en v1.0.7. Experimental: Levram1 sufrió un kernel panic al ejecutar el fork; causa no confirmada.",
-      "version": "v1.0.7",
-      "last_update": "2026-12-27",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.8/eymenhuda-elninoautoloader.elf",
+      "description": "Release nueva o distinta sin revisión de firmware. Referencia anterior (elnino-v1.0.7): Firmware 14.00–14.42 declarado en v1.0.7. Experimental: Levram1 sufrió un kernel panic al ejecutar el fork; causa no confirmada.",
+      "version": "v1.0.8",
+      "last_update": "2026-12-31",
       "category": "System",
       "author": "eymenhuda",
       "source": "https://github.com/eymenhuda/elnino-autoloader",
-      "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81"
+      "checksum": "040af33f27016ddb3806b93dc70aaa7d64ff3d4b1d8e77122a06902c3e5ff157"
     },
     {
       "id": "bfpilot",
@@ -76,15 +76,15 @@
       "id": "ps5-cooling-system-center-pro",
       "icon_key": "c9515a0a8dab40a4c79ede8035f7cb322f2f3c6823ca8ed0a12b43923bd4374e",
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.7.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.7/PS5_Cooling_System_Center_v2.17.7.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.8.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf",
       "description": "Release nueva o distinta sin revisión de firmware. Referencia anterior (v2.17.6): Monitorización de temperatura y sistema. Firmware 1.00–14.42 declarado. No ejecutes varios controladores de ventiladores simultáneamente; consulta las limitaciones.",
-      "version": "v2.17.7",
-      "last_update": "2026-12-28",
+      "version": "v2.17.8",
+      "last_update": "2026-12-31",
       "category": "Monitoring & Debugging",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
-      "checksum": "346f4ee502cb86d7fb9f395813186649227e166b855b54689126976a0b4b9e60"
+      "checksum": "88252b2ea7780bc3548e4822ba0de54ef1876a64f6f7c7f3b5ac4ecf3983fa27"
     },
     {
       "id": "kstuff-ng-14xx",
