@@ -6,15 +6,15 @@
       "id": "kstuff-ng-p2k",
       "icon_key": "7343215d43a9391076eca21fc9a3e0fdb5a229725b7580f53f519233df73ed47",
       "name": "Kstuff-ng-p2k",
-      "filename": "kstuff-ng-p2k-1.06.3.elf",
-      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.3/kstuff-ng-p2k-1.06.3.elf",
+      "filename": "kstuff-ng-p2k-1.06.4.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
       "description": "Release nueva o distinta sin revisión de firmware. Referencia anterior (v1.06-p2k.2): Firmware 1.00–14.42 declarado en la versión unificada v1.06-p2k.2; 14.00/14.10 tienen más pruebas. Experimental. No combinar variantes de Kstuff.",
-      "version": "v1.06.3",
-      "last_update": "2026-12-29",
+      "version": "v1.06.4",
+      "last_update": "2026-12-31",
       "category": "System",
       "author": "Pharaoh2k",
       "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
-      "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d"
+      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838"
     },
     {
       "id": "elnino-autoloader",
@@ -187,16 +187,16 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload",
-      "filename": "ps5upload_v14.0.18.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.18.elf",
+      "filename": "ps5upload_v14.0.21.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.21.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "description": "Versión nueva o distinta sin revisión de firmware. Referencia anterior (v14.0.14, v14.0.15): 14.xx: transferencias observadas en 14.42 con helper 14.0.2; las releases 14.0.14/15 tienen limitaciones y funciones sin verificar. Requiere cliente de la misma versión.",
-      "version": "v14.0.18",
-      "last_update": "2026-12-30",
+      "version": "v14.0.21",
+      "last_update": "2026-12-31",
       "category": "Networking & Servers",
       "author": "phantomptr",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
-      "checksum": "c5fcccc870598eb1aefed542300e83bf6f462d6921d93de8dcd884d6d012d866"
+      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4"
     },
     {
       "id": "ps5-app-dumper",
@@ -243,16 +243,16 @@
     {
       "id": "neoenabler",
       "name": "NeoEnabler",
-      "filename": "NeoEnabler_v0.9.0.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.0.elf",
+      "filename": "NeoEnabler_v0.9.1.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.1.elf",
       "source": "https://github.com/gasb07/NeoEnabler",
       "description": "Versión nueva o distinta sin revisión de firmware. Referencia anterior (v0.8.1): v0.8.1 añade soporte 14.42. Requiere PS Patch System compatible; el autor enlaza el fork 14.42v2, no el ELF original del mirror. Funciones sujetas a firmware y juego.",
-      "version": "v0.9.0",
-      "last_update": "2026-12-29",
+      "version": "v0.9.1",
+      "last_update": "2026-12-30",
       "category": "Games",
       "author": "gasb07",
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d",
-      "checksum": "08b313ebe5a0a74d65780c36e07c988d3d25b1069bba8f1addbfb2ea8a90bb63"
+      "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300"
     },
     {
       "id": "welcomehubactivator",
@@ -299,16 +299,16 @@
     {
       "id": "ps5-web-file-manager",
       "name": "PS5 Web File Manager",
-      "filename": "ps5-web-file-manager_v1.18.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf",
+      "filename": "ps5-web-file-manager_v1.19.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.19.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager",
-      "description": "v1.18 recompilada con SDK hasta 14.42 según el autor; no equivale a todas las funciones probadas. Solo redes de confianza.",
-      "version": "v1.18",
-      "last_update": "2026-12-22",
+      "description": "Versión nueva o distinta sin revisión de firmware. Referencia anterior (v1.18): v1.18 recompilada con SDK hasta 14.42 según el autor; no equivale a todas las funciones probadas. Solo redes de confianza.",
+      "version": "v1.19",
+      "last_update": "2026-12-30",
       "category": "Files & Saves",
       "author": "owendswang",
       "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd",
-      "checksum": "256cea35bffa7e3135561af3dab61e6aa258e91ecd6b6b41348e9a5f382cd9f8"
+      "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c"
     },
     {
       "id": "ps5-dump-forge",
@@ -341,16 +341,16 @@
     {
       "id": "garlic-savemgr",
       "name": "Garlic SaveMgr",
-      "filename": "garlic-savemgr_v2.0.12.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.12.elf",
+      "filename": "garlic-savemgr_v2.0.16.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.16.elf",
       "source": "https://github.com/earthonion/garlic-savemgr",
-      "description": "v2.0.12 recompilada con SDK ca939c8, posterior al soporte de 14.42; no todas las operaciones están probadas. Haz copia de seguridad de las partidas.",
-      "version": "v2.0.12",
-      "last_update": "2026-12-28",
+      "description": "Versión nueva o distinta sin revisión de firmware. Referencia anterior (v2.0.12): v2.0.12 recompilada con SDK ca939c8, posterior al soporte de 14.42; no todas las operaciones están probadas. Haz copia de seguridad de las partidas.",
+      "version": "v2.0.16",
+      "last_update": "2026-12-30",
       "category": "Files & Saves",
       "author": "earthonion",
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed",
-      "checksum": "5a85e5a2fa78b0bc8663d9c228fdd8274d6b49220b21c8439c1e124c2e4ac3cc"
+      "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24"
     },
     {
       "id": "ps5save",
@@ -393,20 +393,6 @@
       "author": "ps5-payload-dev",
       "icon_key": "e26a527c03d4625ec7151301c5b79738ef031bb029d05a7dcded63f488caa7f4",
       "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458"
-    },
-    {
-      "id": "ps5-web-browser-fullscreen",
-      "icon_key": "66ffd9e4a0164b333abd978c82c82eaf0c2081b6f17f618a10e3499384f50a97",
-      "name": "PS5 Web Browser Fullscreen (experimental)",
-      "filename": "web-browser-fullscreen-test13.elf",
-      "url": "https://github.com/owendswang/ps5-web-browser-fullscreen/releases/download/v0.2/web-browser-fullscreen-test13.elf",
-      "description": "Pre-release v0.2: correcciones experimentales para 13.20 y 14.10; menciona offsets corregidos para 14.42. No garantiza funcionamiento en los demás 14.xx.",
-      "version": "v0.2",
-      "last_update": "2026-12-27",
-      "category": "Utilities & Tools",
-      "author": "owendswang",
-      "source": "https://github.com/owendswang/ps5-web-browser-fullscreen",
-      "checksum": "b48c20a3e616c02bcfbc27a456394ff86ca3c9a3a5318ff4961da21a9601e07b"
     },
     {
       "id": "ps-patch-system-14xx",
