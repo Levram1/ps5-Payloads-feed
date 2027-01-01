@@ -6,15 +6,15 @@
       "id": "kstuff-ng-p2k",
       "icon_key": "7343215d43a9391076eca21fc9a3e0fdb5a229725b7580f53f519233df73ed47",
       "name": "Kstuff-ng-p2k",
-      "filename": "kstuff-ng-p2k-1.06.4.elf",
-      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "filename": "kstuff-ng-p2k-1.06.5.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.5/kstuff-ng-p2k-1.06.5.elf",
       "description": "Release nueva o distinta sin revisión de firmware. Referencia anterior (v1.06-p2k.2): Firmware 1.00–14.42 declarado en la versión unificada v1.06-p2k.2; 14.00/14.10 tienen más pruebas. Experimental. No combinar variantes de Kstuff.",
-      "version": "v1.06.4",
-      "last_update": "2026-12-31",
+      "version": "v1.06.5",
+      "last_update": "2027-01-01",
       "category": "System",
       "author": "Pharaoh2k",
       "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
-      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838"
+      "checksum": "525a4442100db8cf5ff9b1b32470554d205b5510a7243d945cffb85f3282281b"
     },
     {
       "id": "elnino-autoloader",
@@ -187,16 +187,16 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload",
-      "filename": "ps5upload_v14.0.21.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.21.elf",
+      "filename": "ps5upload_v14.0.23.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.23.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "description": "Versión nueva o distinta sin revisión de firmware. Referencia anterior (v14.0.14, v14.0.15): 14.xx: transferencias observadas en 14.42 con helper 14.0.2; las releases 14.0.14/15 tienen limitaciones y funciones sin verificar. Requiere cliente de la misma versión.",
-      "version": "v14.0.21",
-      "last_update": "2026-12-31",
+      "version": "v14.0.23",
+      "last_update": "2027-01-01",
       "category": "Networking & Servers",
       "author": "phantomptr",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
-      "checksum": "390b682c869a2cb849260e53b3c6bfdb977c2f93f4eb5e91f9ef0eb4f804b9f4"
+      "checksum": "2cc487c0492fe9c7d3a7ec2a248316f24e576c56d82c7159fcd8e1c21bcf0fae"
     },
     {
       "id": "ps5-app-dumper",
@@ -341,16 +341,16 @@
     {
       "id": "garlic-savemgr",
       "name": "Garlic SaveMgr",
-      "filename": "garlic-savemgr_v2.0.16.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.16.elf",
+      "filename": "garlic-savemgr_v2.0.20.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.20.elf",
       "source": "https://github.com/earthonion/garlic-savemgr",
       "description": "Versión nueva o distinta sin revisión de firmware. Referencia anterior (v2.0.12): v2.0.12 recompilada con SDK ca939c8, posterior al soporte de 14.42; no todas las operaciones están probadas. Haz copia de seguridad de las partidas.",
-      "version": "v2.0.16",
-      "last_update": "2026-12-30",
+      "version": "v2.0.20",
+      "last_update": "2027-01-01",
       "category": "Files & Saves",
       "author": "earthonion",
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed",
-      "checksum": "de64d5e7fca2d226114f93bde49c82c81d44f5457fa943c449943ed86ced3c24"
+      "checksum": "6d1679fd066813ef9d5defb1621b9fe57b311445efa66eafcd9fd8c695357a34"
     },
     {
       "id": "ps5save",
