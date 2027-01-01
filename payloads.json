@@ -104,15 +104,15 @@
       "id": "elkerninostuff",
       "icon_key": "4dad1dad516aea0a3b8865f40f53c65401e739db6298a0380104b61bd73ea5d8",
       "name": "ElKerninoStuff (14.xx)",
-      "filename": "ElKerninoStuff-v0.1.9.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
+      "filename": "ElKerninoStuff-v0.2.0.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
       "description": "Release nueva o distinta sin revisión de firmware. Referencia anterior (v0.1.7): 14.00–14.42 declarado en v0.1.7. Desarrollo experimental; se han comunicado problemas de reposo y estabilidad. No combinar con otros Kstuff.",
-      "version": "v0.1.9",
-      "last_update": "2026-12-30",
+      "version": "v0.2.0",
+      "last_update": "2026-12-31",
       "category": "System",
       "author": "Fenix46",
       "source": "https://github.com/Fenix46/kstuff-ng-14.xx",
-      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b"
+      "checksum": "07805360bf759b0761520ba1f90ba7e32347a8776b5739edc49318e1af162e68"
     },
     {
       "id": "kraken-mount",
@@ -174,15 +174,15 @@
       "id": "ps5-fgng",
       "icon_key": "3f88e052006c8d574a67156636d05eec85995e9abe89c9b12dbe1dcea2374ead",
       "name": "PS5-FGNG (GTA VI Frame Generation)",
-      "filename": "ps5-fg-ng-1.0.0.elf",
-      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.0/ps5-fg-ng-1.0.0.elf",
-      "description": "v1.0.0: variante MOTION/FSR3 recomendada por el autor, para GTA VI 01.002.001. El ELF publicado reconoce 14.00/14.10 según PR #310; no se confirma funcionamiento en todos los modelos. El soporte de 14.23/14.40 tiene propuestas de cambios al SDK, no una release oficial. 30→60 FPS generados, no 60 FPS nativos. No combinar con ViceTuner u otros generadores de fotogramas.",
-      "version": "v1.0.0",
-      "last_update": "2026-12-19",
+      "filename": "ps5-fg-ng-1.0.1.elf",
+      "url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+      "description": "Release nueva o distinta sin revisión de firmware. Referencia anterior (v1.0.0): v1.0.0: variante MOTION/FSR3 recomendada por el autor, para GTA VI 01.002.001. El ELF publicado reconoce 14.00/14.10 según PR #310; no se confirma funcionamiento en todos los modelos. El soporte de 14.23/14.40 tiene propuestas de cambios al SDK, no una release oficial. 30→60 FPS generados, no 60 FPS nativos. No combinar con ViceTuner u otros generadores de fotogramas.",
+      "version": "v1.0.1",
+      "last_update": "2026-12-31",
       "category": "Game Patches",
       "author": "Swordpdf",
       "source": "https://github.com/Swordpdf/ps5-fgng",
-      "checksum": "9b79acc5b03b15d8e711c2a06d507e2817a5af99eeb4b23b517629880c884156"
+      "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22"
     },
     {
       "id": "ps5upload",
