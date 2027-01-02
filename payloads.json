@@ -76,15 +76,15 @@
       "id": "ps5-cooling-system-center-pro",
       "icon_key": "c9515a0a8dab40a4c79ede8035f7cb322f2f3c6823ca8ed0a12b43923bd4374e",
       "name": "PS5 Cooling & System Center Pro",
-      "filename": "PS5_Cooling_System_Center_v2.17.8.elf",
-      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.8/PS5_Cooling_System_Center_v2.17.8.elf",
+      "filename": "PS5_Cooling_System_Center_v2.17.9.elf",
+      "url": "https://github.com/strongt1me/ps5-cooling-system-center-pro/releases/download/v2.17.9/PS5_Cooling_System_Center_v2.17.9.elf",
       "description": "Release nueva o distinta sin revisión de firmware. Referencia anterior (v2.17.6): Monitorización de temperatura y sistema. Firmware 1.00–14.42 declarado. No ejecutes varios controladores de ventiladores simultáneamente; consulta las limitaciones.",
-      "version": "v2.17.8",
-      "last_update": "2026-12-31",
+      "version": "v2.17.9",
+      "last_update": "2027-01-02",
       "category": "Monitoring & Debugging",
       "author": "strongt1me",
       "source": "https://github.com/strongt1me/ps5-cooling-system-center-pro",
-      "checksum": "88252b2ea7780bc3548e4822ba0de54ef1876a64f6f7c7f3b5ac4ecf3983fa27"
+      "checksum": "4b8e9107ea5f31cd59acce2390c44c02bcb39671a17981110b8b1980f561af71"
     },
     {
       "id": "kstuff-ng-14xx",
@@ -133,14 +133,14 @@
       "icon_key": "c1afda2a2f98b4dc3843e2a708e361e2e153a9f8ce473508c2fec142438c2ec2",
       "name": "nexHEN (PS5)",
       "filename": "nexHEN-PS5.elf",
-      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
-      "description": "Entorno homebrew. v1.50 declara soporte PS5 14.00–14.42. Experimental; puede incorporar otros componentes y entrar en conflicto con ellos. No usar junto a otros HEN.",
-      "version": "v1.50",
-      "last_update": "2026-12-25",
+      "url": "https://github.com/ItsJokerZz/nexHEN/releases/download/v2.00/nexHEN-PS5.elf",
+      "description": "Release nueva o distinta sin revisión de firmware. Referencia anterior (v1.50): Entorno homebrew. v1.50 declara soporte PS5 14.00–14.42. Experimental; puede incorporar otros componentes y entrar en conflicto con ellos. No usar junto a otros HEN.",
+      "version": "v2.00",
+      "last_update": "2027-01-02",
       "category": "System",
       "author": "ItsJokerZz",
       "source": "https://github.com/ItsJokerZz/nexHEN",
-      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04"
+      "checksum": "68c074a08ac87c850c8e875e790798c7efc0d2e5a5e39e26e298f558e4e0aa8e"
     },
     {
       "id": "pkg-manager",
@@ -187,16 +187,16 @@
     {
       "id": "ps5upload",
       "name": "PS5Upload",
-      "filename": "ps5upload_v14.0.23.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.23.elf",
+      "filename": "ps5upload_v14.0.26.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.26.elf",
       "source": "https://github.com/phantomptr/ps5upload",
       "description": "Versión nueva o distinta sin revisión de firmware. Referencia anterior (v14.0.14, v14.0.15): 14.xx: transferencias observadas en 14.42 con helper 14.0.2; las releases 14.0.14/15 tienen limitaciones y funciones sin verificar. Requiere cliente de la misma versión.",
-      "version": "v14.0.23",
+      "version": "v14.0.26",
       "last_update": "2027-01-01",
       "category": "Networking & Servers",
       "author": "phantomptr",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
-      "checksum": "2cc487c0492fe9c7d3a7ec2a248316f24e576c56d82c7159fcd8e1c21bcf0fae"
+      "checksum": "95654582521f1f68fe9ef1c757a7dae646bc9e15a91a1b37b04900908c9d5e39"
     },
     {
       "id": "ps5-app-dumper",
@@ -243,16 +243,16 @@
     {
       "id": "neoenabler",
       "name": "NeoEnabler",
-      "filename": "NeoEnabler_v0.9.1.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.1.elf",
+      "filename": "NeoEnabler_v0.9.2.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.2.elf",
       "source": "https://github.com/gasb07/NeoEnabler",
       "description": "Versión nueva o distinta sin revisión de firmware. Referencia anterior (v0.8.1): v0.8.1 añade soporte 14.42. Requiere PS Patch System compatible; el autor enlaza el fork 14.42v2, no el ELF original del mirror. Funciones sujetas a firmware y juego.",
-      "version": "v0.9.1",
-      "last_update": "2026-12-30",
+      "version": "v0.9.2",
+      "last_update": "2027-01-01",
       "category": "Games",
       "author": "gasb07",
       "icon_key": "faacbcbeedaf4e72af5398f611d4d5ff788dfddf8d4080b500492e6cf55cc35d",
-      "checksum": "aabe30a0cbce533197b7b9fa7aef742f4faae50db445ba6def5fd1616cfc1300"
+      "checksum": "b64936443fa23fa46c49022affb6bd91a793dad033967496c9c630a86529d7e2"
     },
     {
       "id": "welcomehubactivator",
@@ -313,16 +313,16 @@
     {
       "id": "ps5-dump-forge",
       "name": "PS5 Dump Forge",
-      "filename": "ps5-dump-forge_v0.7.3.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.7.3.elf",
+      "filename": "ps5-dump-forge_v0.7.4.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.7.4.elf",
       "source": "https://github.com/quer3q/ps5-dump-forge",
-      "description": "Soporte de payload hasta 14.42 añadido en v0.7.2. Solo archivos propios o autorizados.",
-      "version": "v0.7.3",
-      "last_update": "2026-12-27",
+      "description": "Versión nueva o distinta sin revisión de firmware. Referencia anterior (v0.7.3): Soporte de payload hasta 14.42 añadido en v0.7.2. Solo archivos propios o autorizados.",
+      "version": "v0.7.4",
+      "last_update": "2027-01-01",
       "category": "Games",
       "author": "quer3q",
       "icon_key": "5ab5a0df9580b7ed460face021e302fe2c4496183699aeffc891232046288261",
-      "checksum": "a68ceb3d5f9774c907e95bea5aff601c6c438669f9ebcdf4a7f7ddb1c1e914c8"
+      "checksum": "fd1e790fe693349f082da0985e7df93c4ab446002007ecebde8cc577967cfc88"
     },
     {
       "id": "ftpsrv-drakmor",
@@ -341,16 +341,16 @@
     {
       "id": "garlic-savemgr",
       "name": "Garlic SaveMgr",
-      "filename": "garlic-savemgr_v2.0.20.elf",
-      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.20.elf",
+      "filename": "garlic-savemgr_v2.0.24.elf",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.24.elf",
       "source": "https://github.com/earthonion/garlic-savemgr",
       "description": "Versión nueva o distinta sin revisión de firmware. Referencia anterior (v2.0.12): v2.0.12 recompilada con SDK ca939c8, posterior al soporte de 14.42; no todas las operaciones están probadas. Haz copia de seguridad de las partidas.",
-      "version": "v2.0.20",
-      "last_update": "2027-01-01",
+      "version": "v2.0.24",
+      "last_update": "2027-01-02",
       "category": "Files & Saves",
       "author": "earthonion",
       "icon_key": "2cc3ca2be798749bb50ba4dc2afcb00a321542352e95087aa89b0e53c9b3e2ed",
-      "checksum": "6d1679fd066813ef9d5defb1621b9fe57b311445efa66eafcd9fd8c695357a34"
+      "checksum": "6a181249d904797ace50d6dc28d01043637118f670309bdaf086242ef8c09b39"
     },
     {
       "id": "ps5save",
